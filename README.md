@@ -37,7 +37,7 @@
 - Exploratory Data Analysis (EDA)
 - SQL-based analysis and datasets
 
-🔗 **Kaggle:** https://www.kaggle.com/yourusername
+🔗 **Kaggle:** https://www.kaggle.com/jabusk
 
 ---
 
@@ -51,7 +51,8 @@
 ---
 
 ## 📫 Connect With Me
-- GitHub: https://github.com/yourusername
-- Kaggle: https://www.kaggle.com/yourusername
+- GitHub: https://github.com/nqabasikeyi
+- Kaggle: https://www.kaggle.com/jabusk
+- X: https://www.x.com/nqaba_sikeyi
 
 > “Learning in public. Building daily. Improving relentlessly.”
