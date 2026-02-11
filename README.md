@@ -51,6 +51,7 @@
 ---
 
 ## 📫 Connect With Me
+- Portfolio: https://nqabasikeyi-portfolio.netlify.app/
 - GitHub: https://github.com/nqabasikeyi
 - Kaggle: https://www.kaggle.com/jabusk
 - X: https://www.x.com/nqaba_sikeyi
