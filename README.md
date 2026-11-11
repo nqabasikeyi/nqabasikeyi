@@ -1,9 +1,14 @@
-# Hi there, I'm Nqaba 👋
+# Nqaba Sikeyi
+Data scientist | Machine learning for climate and Earth-observation data
+Python · SQL · scikit-learn · geospatial analysis · Zimbabwe
 
-🚀 **Aspiring Software Developer & Cloud Engineer**  
-📊 **Data-oriented | Backend-focused | AWS Enthusiast**  
-🎓 **Computer Science Teacher | Lifelong Learner**
+## Featured work
+- Cross-city transfer learning on Landsat: urban building-age classification (Madrid → Amsterdam), zero-shot vs few-shot adaptation
+- 44-year Zimbabwe drought analysis (SPEI/SPI, 1981–2024) with Google Earth Engine
+- Smart-campus distributed monitoring and load balancing (Flask, Docker Compose)
 
+## Contact
+Portfolio · Kaggle · LinkedIn
 ---
 
 ## 👨🏽‍💻 About Me
